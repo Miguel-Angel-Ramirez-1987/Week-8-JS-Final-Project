@@ -4,38 +4,29 @@
 
 
 
-
-
-let button clicked equals event listener begin to listen and captures the input. 
-button.addEventListener(" a number was clicked ", (the event is the number and the combination of numbers and values clicked with the equal sign totaling the result. ) =>
-
-
-
-
-let thenumber = Number(prompt("Pick a number"));
-
-let accountBalance = calculateAccountBalance("the number equals number clicked times prompt times pick a number")
-
-let report = new Report(result of calulate account balance goes here)
-
- 
-const result = function( of clicking the number to calculate) {
-    return arithmetic of the calculated clicked numbers
-
+let body = document.querySelector("body");
+let currentEquation;
+function calculator(currentEquation) {
+    let currentEquation = sum(buttonClicked);
+    let buttonClicked = function buttonClicked(event) {
+        let array = [button-1,button-2,button-3,button-4,button-5,button-6,button-7,button-8,button-9,button-0,button-plus,button-minus,button-multiply,button-divide,button-equals,button-clear];
+        if (event.key =="buttonClicked") {  
+            return currentEquation;
+            let result = sum(currentEquation);
+            return result;
+        }
+    } 
 }
+console.log(result);
 
-window.addEventListener("click", () => {
-    
-});
-
-let button = document.querySelector("button");
-button.addEventListener("click", () => {"number clicked", event arithemtic of the calculated clicked numbers  
-    
-})
-
-console.log(thenumber);(Result of the Arithmetic goes here)
-
-localStorage.setItem("new report",)) {
-
+let id="last-result-display" = document.querySelector("id=last-result-display");
+let lastResult;
+const displayingTheLastResults = function() {
+    localStorage.setItem(result);
+    return localStorage.getItem(result);
 }
+console.log(result);
+
+
+
 
